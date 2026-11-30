@@ -461,9 +461,9 @@
       "variants": [
         {
           "variant_name": "D1 | WiFi (current)",
-          "price_usd": 199,
+          "price_usd": 159,
           "power_watts": null,
-          "notes": "Current official shop price $199 (verified on weatherxm.com/shop crawl ~Sep 23 2026). WiFi connectivity; community reports it requires USB power (not fully solar-autonomous). Successor of the WB1200 WiFi bundle."
+          "notes": "Current official shop price $199 (verified on weatherxm.com/shop crawl ~Sep 23 2026). WiFi connectivity; community reports it requires USB power (not fully solar-autonomous). Successor of the WB1200 WiFi bundle. Price dropped to $159 (verified 2026-11-30, weatherxm.com/product/wb1200-wifi-d1)."
         },
         {
           "variant_name": "D1 Open Edition | WiFi",
@@ -473,9 +473,9 @@
         },
         {
           "variant_name": "H2 | Helium LoRaWAN — Network Edition (current)",
-          "price_usd": 189,
+          "price_usd": 149,
           "power_watts": null,
-          "notes": "Network Edition $189 (verified 2026-10-26, live browser, weatherxm.com/shop). WeatherXM now frames the H2 as two editions: Network Edition $189 / Open Edition $239 (the $189 was briefly shown as a 'sale' price in Oct 2026 before the edition split)."
+          "notes": "Network Edition $189 (verified 2026-10-26, live browser, weatherxm.com/shop). WeatherXM now frames the H2 as two editions: Network Edition $189 / Open Edition $239 (the $189 was briefly shown as a 'sale' price in Oct 2026 before the edition split). Price dropped to $149 (verified 2026-11-30, weatherxm.com/product/ws2001-helium-lorawan)."
         },
         {
           "variant_name": "H2 | Helium LoRaWAN — Open Edition",
@@ -543,7 +543,7 @@
         "https://www.crowdsupply.com/weatherxm/weatherxm-d2-mesh",
         "https://weatherxm.com/stations"
       ],
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "data_quality": "solid",
       "affiliate_note": "WeatherXM runs an official reseller/distributor program (listed on their shop page). Extra 10% off for purchases paid in $WXM."
     },
