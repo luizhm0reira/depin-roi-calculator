@@ -75,9 +75,9 @@
       "variants": [
         {
           "variant_name": "US915 / EU868 (SX1302)",
-          "price_usd": 98,
+          "price_usd": 109,
           "power_watts": null,
-          "notes": "IMPORTANT: the currently sold 'M2 Multi-Platform' gateway explicitly does NOT support the Helium network (cannot connect to SenseCAP Hotspot App/Dashboard) per seeedstudio.com. An older SenseCAP MX-series 'M2 Data Only' did support Helium but is not the current product. Price $98 verified 2026-11-16 on the official Seeed product page (was $99)."
+          "notes": "IMPORTANT: the currently sold 'M2 Multi-Platform' gateway explicitly does NOT support the Helium network (cannot connect to SenseCAP Hotspot App/Dashboard) per seeedstudio.com. An older SenseCAP MX-series 'M2 Data Only' did support Helium but is not the current product. Price $98 verified 2026-11-16 on the official Seeed product page (was $99). Price raised to $109 (verified 2026-12-07, Seeed)."
         }
       ],
       "earnings_model": "Not applicable — not Helium-compatible, earns nothing on Helium.",
@@ -88,7 +88,7 @@
         "https://www.seeedstudio.com/SenseCAP-Multi-Platform-LoRaWAN-Indoor-Gateway-SX1302-EU868-p-5471.html",
         "https://wiki.seeedstudio.com/SenseCAP-M2-Data-Only-FAQ/"
       ],
-      "last_verified": "2026-11-16",
+      "last_verified": "2026-12-07",
       "data_quality": "solid",
       "affiliate_note": "Seeed Studio affiliate approved 2026-10-05 (code zDAXnT9)."
     },
@@ -461,9 +461,9 @@
       "variants": [
         {
           "variant_name": "D1 | WiFi (current)",
-          "price_usd": 159,
+          "price_usd": 199,
           "power_watts": null,
-          "notes": "Current official shop price $199 (verified on weatherxm.com/shop crawl ~Sep 23 2026). WiFi connectivity; community reports it requires USB power (not fully solar-autonomous). Successor of the WB1200 WiFi bundle. Price dropped to $159 (verified 2026-11-30, weatherxm.com/product/wb1200-wifi-d1)."
+          "notes": "Current official shop price $199 (verified on weatherxm.com/shop crawl ~Sep 23 2026). WiFi connectivity; community reports it requires USB power (not fully solar-autonomous). Successor of the WB1200 WiFi bundle. Price dropped to $159 (verified 2026-11-30, weatherxm.com/product/wb1200-wifi-d1). The $159 price was a Black Friday-period drop — back to $199 regular (verified 2026-12-07)."
         },
         {
           "variant_name": "D1 Open Edition | WiFi",
@@ -473,9 +473,9 @@
         },
         {
           "variant_name": "H2 | Helium LoRaWAN — Network Edition (current)",
-          "price_usd": 149,
+          "price_usd": 189,
           "power_watts": null,
-          "notes": "Network Edition $189 (verified 2026-10-26, live browser, weatherxm.com/shop). WeatherXM now frames the H2 as two editions: Network Edition $189 / Open Edition $239 (the $189 was briefly shown as a 'sale' price in Oct 2026 before the edition split). Price dropped to $149 (verified 2026-11-30, weatherxm.com/product/ws2001-helium-lorawan)."
+          "notes": "Network Edition $189 (verified 2026-10-26, live browser, weatherxm.com/shop). WeatherXM now frames the H2 as two editions: Network Edition $189 / Open Edition $239 (the $189 was briefly shown as a 'sale' price in Oct 2026 before the edition split). Price dropped to $149 (verified 2026-11-30, weatherxm.com/product/ws2001-helium-lorawan). The $149 price was a Black Friday-period drop — back to $189 regular (verified 2026-12-07)."
         },
         {
           "variant_name": "H2 | Helium LoRaWAN — Open Edition",
@@ -543,7 +543,7 @@
         "https://www.crowdsupply.com/weatherxm/weatherxm-d2-mesh",
         "https://weatherxm.com/stations"
       ],
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "data_quality": "solid",
       "affiliate_note": "WeatherXM runs an official reseller/distributor program (listed on their shop page). Extra 10% off for purchases paid in $WXM."
     },
@@ -563,7 +563,7 @@
           "variant_name": "DIMO LTE S1 (Americas)",
           "price_usd": 99.99,
           "power_watts": 1,
-          "notes": "Americas version, in stock (verified 2026-10-12). Coexists with the LTE R1 listings. OBD2 vehicle device. Separate S1 listing confirmed live at $99.99 (2026-11-16) — a 2026-11-09 check that missed it was a false alarm."
+          "notes": "Americas version, in stock (verified 2026-10-12). Coexists with the LTE R1 listings. OBD2 vehicle device. Separate S1 listing confirmed live at $99.99 (2026-11-16) — a 2026-11-09 check that missed it was a false alarm. UPDATE (2026-12-07): delisted from drivedimo.com again in this week's check (it had also briefly disappeared in Nov 2026). Kept listed with last price; treat availability as intermittent."
         },
         {
           "variant_name": "DIMO AutoPi (discontinued)",
@@ -596,7 +596,7 @@
         "https://drivedimo.com/products/dimo-lte-r1",
         "https://medium.com/@imrankhan.digital/what-makes-dimo-lte-r1-dimo-autopi-and-dimo-macaron-different-85da9613b38e"
       ],
-      "last_verified": "2026-11-16",
+      "last_verified": "2026-12-07",
       "data_quality": "shaky",
       "affiliate_note": "No official DIMO affiliate program found — Buy button links the official DIMO store (non-affiliate)."
     },
@@ -610,7 +610,7 @@
           "variant_name": "Marco (current)",
           "price_usd": 299,
           "power_watts": null,
-          "notes": "Official list price $299 (per Nubila/Depinport Oct 2025; nubila.ai/mall is the official shop — price there not directly verified). Retail: Home Depot $153.49 (out of stock, Sep 2026), reseller discounts ~$269 with codes. Solar-powered, 4000mAh battery (3+ days runtime), USB-C rechargeable, WiFi 2.4G + BLE 5.0, IP56. 5-in-1: temp/humidity/pressure/wind/UV. Power draw from wall is zero (solar); no published wattage."
+          "notes": "Official list price $299 (per Nubila/Depinport Oct 2025; nubila.ai/mall is the official shop — price there not directly verified). Retail: Home Depot $153.49 (out of stock, Sep 2026), reseller discounts ~$269 with codes. Solar-powered, 4000mAh battery (3+ days runtime), USB-C rechargeable, WiFi 2.4G + BLE 5.0, IP56. 5-in-1: temp/humidity/pressure/wind/UV. Power draw from wall is zero (solar); no published wattage. NOTE (2026-12-07): the official Nubila store was unavailable during this week's check — price shown is the last verified one."
         }
       ],
       "earnings_model": "Stations collect real-time weather data for the Nubila network and earn incentives via points (sNUBI) and $NB token allocations around TGE/airdrops; validator nodes (Cloud/Rainy/Sunny on Monad) earn $NB for attesting environmental data. No fixed daily rate published. Note: there is NO 'dual miner' hardware — the original brief's premise was a misunderstanding; validator nodes are license-type nodes, not hardware.",
@@ -622,7 +622,7 @@
         "https://nubila.ai/mall",
         "https://www.homedepot.com/p/nubila-Marco-Smart-Weather-Station-with-Wi-Fi-and-Bluetooth-Connectivity-Marco1/339375317"
       ],
-      "last_verified": "2026-10-02",
+      "last_verified": "2026-12-07",
       "data_quality": "shaky",
       "affiliate_note": "Official distributor Depinport (depinport.com) with discount codes; heliumdeploy.com sold Marco with 10% off creator coupon (ismarterr). No verified direct affiliate program."
     },
