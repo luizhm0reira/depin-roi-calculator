@@ -175,15 +175,15 @@
       "variants": [
         {
           "variant_name": "MNTD. Blackspot (RAK Hotspot V2 rebrand)",
-          "price_usd": null,
+          "price_usd": 179,
           "power_watts": 5,
-          "notes": "getmntd.com is still live and sells RAK Hotspot V2 bundles (Indoor from $292, Outdoor from $398 per search crawl); standalone Blackspot retail pricing not re-verified. StockX US915 Blackspot last sale $80 (resale)."
+          "notes": "getmntd.com is still live and sells RAK Hotspot V2 bundles (Indoor from $292, Outdoor from $398 per search crawl); standalone Blackspot retail pricing not re-verified. StockX US915 Blackspot last sale $80 (resale). Price $179 verified 2026-12-21 on getmntd.com (marked down from $419)."
         },
         {
           "variant_name": "MNTD. Goldspot (limited edition, 8GB RAM)",
-          "price_usd": null,
+          "price_usd": 479,
           "power_watts": 5,
-          "notes": "Limited-edition RAK variant; no current official list price found — only coupon/resale listings. Sept-2026 coupon page shows active promos, suggesting residual stock."
+          "notes": "Limited-edition RAK variant; no current official list price found — only coupon/resale listings. Sept-2026 coupon page shows active promos, suggesting residual stock. Price $479 seen 2026-12-21 in getmntd.com homepage structured data (limited availability) — not yet confirmed on the Goldspot product page."
         },
         {
           "variant_name": "MNTD. Light Hotspot Indoor/Outdoor (announced)",
@@ -200,7 +200,7 @@
         "https://getmntd.com/",
         "https://stockx.com/mntd-helium-blackspot-miner-us915-hnt"
       ],
-      "last_verified": "2026-10-02",
+      "last_verified": "2026-12-21",
       "data_quality": "shaky",
       "affiliate_note": null
     },
@@ -608,21 +608,22 @@
       "variants": [
         {
           "variant_name": "Marco (current)",
-          "price_usd": 299,
+          "price_usd": 169,
           "power_watts": null,
-          "notes": "Official list price $299 (per Nubila/Depinport Oct 2025; nubila.ai/mall is the official shop — price there not directly verified). Retail: Home Depot $153.49 (out of stock, Sep 2026), reseller discounts ~$269 with codes. Solar-powered, 4000mAh battery (3+ days runtime), USB-C rechargeable, WiFi 2.4G + BLE 5.0, IP56. 5-in-1: temp/humidity/pressure/wind/UV. Power draw from wall is zero (solar); no published wattage. NOTE (2026-12-07): the official Nubila store was unavailable during this week's check — price shown is the last verified one. UPDATE (2026-12-14): official store still unavailable (second week)."
+          "notes": "Official list price $299 (per Nubila/Depinport Oct 2025; nubila.ai/mall is the official shop — price there not directly verified). Retail: Home Depot $153.49 (out of stock, Sep 2026), reseller discounts ~$269 with codes. Solar-powered, 4000mAh battery (3+ days runtime), USB-C rechargeable, WiFi 2.4G + BLE 5.0, IP56. 5-in-1: temp/humidity/pressure/wind/UV. Power draw from wall is zero (solar); no published wattage. NOTE (2026-12-07): the official Nubila store was unavailable during this week's check — price shown is the last verified one. UPDATE (2026-12-14): official store still unavailable (second week). UPDATE (2026-12-21): price dropped to $169 — the buy route moved to Nubila's official eBay storefront (seller 'nubila', free 2-4 day US shipping); the Shopify store remains unavailable."
         }
       ],
       "earnings_model": "Stations collect real-time weather data for the Nubila network and earn incentives via points (sNUBI) and $NB token allocations around TGE/airdrops; validator nodes (Cloud/Rainy/Sunny on Monad) earn $NB for attesting environmental data. No fixed daily rate published. Note: there is NO 'dual miner' hardware — the original brief's premise was a misunderstanding; validator nodes are license-type nodes, not hardware.",
       "estimate_source": "unverifiable",
       "typical_daily_tokens": null,
-      "affiliate_url": "https://heliumdeploy.com?sca_ref=9938687.bAGNgOUGqm",
+      "affiliate_url": "https://www.ebay.com/itm/306885297774",
       "sources": [
         "https://nubila.ai/device",
         "https://nubila.ai/mall",
-        "https://www.homedepot.com/p/nubila-Marco-Smart-Weather-Station-with-Wi-Fi-and-Bluetooth-Connectivity-Marco1/339375317"
+        "https://www.homedepot.com/p/nubila-Marco-Smart-Weather-Station-with-Wi-Fi-and-Bluetooth-Connectivity-Marco1/339375317",
+        "https://www.ebay.com/itm/306885297774"
       ],
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-21",
       "data_quality": "shaky",
       "affiliate_note": "Official distributor Depinport (depinport.com) with discount codes; heliumdeploy.com sold Marco with 10% off creator coupon (ismarterr). No verified direct affiliate program."
     },
@@ -955,7 +956,7 @@
       "name": "NATIX VX360",
       "network": "NATIX",
       "token_symbol": "NATIX",
-      "earnings_model": "Drivers earn $NATIX for driving footage that NATIX monetizes for HD map-making and autonomous-vehicle scenario generation. Rewards depend on miles driven, footage value, and data scarcity in the driver's geography; only footage captured while driving (not parked, not in privacy zones) counts. NATIX's official claim: \"Earn up to $60 USD (in $NATIX) per month\" based on January 2026 token rates, with expected ROI in 6-12 months of use. No official per-device daily-token figure is published.",
+      "earnings_model": "7-tier monthly rewards (from 2026-12-01): 2 points per eligible km; monthly payout from 80,500 NATIX (Tier 1, 1,000 pts) up to 425,000 NATIX (Tier 7, 50,000 pts). USDC test Dec 2026-Feb 2027 for the top-3 tiers (+50/+85/+150 USDC). Replaces the old 'up to $60/month' claim.",
       "estimate_source": "official",
       "typical_daily_tokens": null,
       "affiliate_url": null,
@@ -963,7 +964,7 @@
         "https://www.natix.network/vx360-depin-dashcam",
         "https://chainwire.org/2024/11/26/natix-launches-vx360-unlocking-360-tesla-dashcam-footage-for-mapping-and-autonomous-driving/"
       ],
-      "last_verified": "2026-11-16",
+      "last_verified": "2026-12-21",
       "data_quality": "solid",
       "affiliate_note": null,
       "variants": [
