@@ -52,7 +52,7 @@
           "variant_name": "US915 / EU868 (2GB, NCNR)",
           "price_usd": 519,
           "power_watts": 5,
-          "notes": "In stock at seeedstudio.com as of 2026-10-02; sold under Non-Cancellable/Non-Returnable policy; Seeed notes 2/4/8GB ship randomly. Power: 5V DC input, widely cited ~5W typical. Reseller alternative: vesuviustreamline.com EU868 at EUR 460.16 ex-tax. NOTE (2026-12-14): the US915 product page returns 404 on Seeed — currently unbuyable there; price shown is the last verified one."
+          "notes": "In stock at seeedstudio.com as of 2026-10-02; sold under Non-Cancellable/Non-Returnable policy; Seeed notes 2/4/8GB ship randomly. Power: 5V DC input, widely cited ~5W typical. Reseller alternative: vesuviustreamline.com EU868 at EUR 460.16 ex-tax. NOTE (2026-12-14): the US915 product page returns 404 on Seeed — currently unbuyable there; price shown is the last verified one. CONFIRMED REMOVED (2026-12-28): Seeed store search returns no M1 product at all — the listing is gone, not just the US915 page. Kept here with its last price for reference."
         }
       ],
       "earnings_model": "Same Helium IoT PoC model as other full hotspots: earns IOT for beacons, challenges, witnesses and data transfer; placement near window, reward scales with witnessed hotspots in hex.",
@@ -63,7 +63,7 @@
         "https://www.seeedstudio.com/SenseCAP-M1-LoRaWAN-Indoor-Gateway-US915-p-5023.html",
         "https://vesuviustreamline.com/en/product/1754/sensecap-m1-lorawan-indoor-gateway-eu868-helium-miner-in-stock.html"
       ],
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-28",
       "data_quality": "solid",
       "affiliate_note": "Seeed Studio affiliate approved 2026-10-05 (code zDAXnT9)."
     },
@@ -825,7 +825,7 @@
         "https://airnode.worldmobile.net/reservations",
         "https://airnode.worldmobile.net/reservations/bundles"
       ],
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-28",
       "data_quality": "shaky",
       "affiliate_note": null,
       "variants": [
@@ -839,7 +839,7 @@
           "variant_name": "Link",
           "price_usd": 749,
           "power_watts": null,
-          "notes": "Endpoint connectivity for high-speed internet at customer sites. $699 for Early Access Whitelist members per Aug 2024 Batch Two announcement."
+          "notes": "Endpoint connectivity for high-speed internet at customer sites. $699 for Early Access Whitelist members per Aug 2024 Batch Two announcement. NOTE (2026-12-28): no longer listed on the reservations or bundles pages — kept here with its last price for reference."
         },
         {
           "variant_name": "Portal 180",
@@ -881,25 +881,25 @@
           "variant_name": "Frontier Core",
           "price_usd": 585,
           "power_watts": null,
-          "notes": "Managed Wi-Fi AirNode for the Philippines rollout (Siargao); remote ownership, fixed monthly base reward. Tier 'Core'. Price published on worldmobile.io/airnodes + official blog (tiers announced 2026-09-21, updated 2026-10-14); volume pricing by tier. Verified 2026-10-19. Operator comp (fixed base, official platform): $17.55/mo."
+          "notes": "Managed Wi-Fi AirNode for the Philippines rollout (Siargao); remote ownership, fixed monthly base reward. Tier 'Core'. Price published on worldmobile.io/airnodes + official blog (tiers announced 2026-09-21, updated 2026-10-14); volume pricing by tier. Verified 2026-10-19. Operator comp (fixed base, official platform): $17.55/mo. SOLD OUT (2026-12-28)."
         },
         {
           "variant_name": "Frontier Plus",
           "price_usd": 750,
           "power_watts": null,
-          "notes": "Managed Wi-Fi AirNode, Philippines rollout. Tier 'Plus'. Fixed monthly base reward. Verified 2026-10-19. Operator comp (fixed base, official platform): $22.50/mo."
+          "notes": "Managed Wi-Fi AirNode, Philippines rollout. Tier 'Plus'. Fixed monthly base reward. Verified 2026-10-19. Operator comp (fixed base, official platform): $22.50/mo. SOLD OUT (2026-12-28)."
         },
         {
           "variant_name": "Frontier Pro",
           "price_usd": 1000,
           "power_watts": null,
-          "notes": "Managed Wi-Fi AirNode, Philippines rollout. Tier 'Pro'. Fixed monthly base reward. Verified 2026-10-19. Operator comp (fixed base, official platform): $30.00/mo."
+          "notes": "Managed Wi-Fi AirNode, Philippines rollout. Tier 'Pro'. Fixed monthly base reward. Verified 2026-10-19. Operator comp (fixed base, official platform): $30.00/mo. SOLD OUT (2026-12-28)."
         },
         {
           "variant_name": "Frontier Max",
           "price_usd": 1950,
           "power_watts": null,
-          "notes": "Managed Wi-Fi AirNode, Philippines rollout. Tier 'Max'. Fixed monthly base reward. Verified 2026-10-19. Operator comp (fixed base, official platform): $58.50/mo."
+          "notes": "Managed Wi-Fi AirNode, Philippines rollout. Tier 'Max'. Fixed monthly base reward. Verified 2026-10-19. Operator comp (fixed base, official platform): $58.50/mo. SOLD OUT (2026-12-28)."
         },
         {
           "variant_name": "Pulse",
